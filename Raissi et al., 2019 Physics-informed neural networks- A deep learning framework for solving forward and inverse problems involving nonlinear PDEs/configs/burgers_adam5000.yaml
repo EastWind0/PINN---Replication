@@ -1,0 +1,22 @@
+name: burgers_adam5000
+seed: 1234
+dtype: float64
+device: cuda
+nu: 0.003183098861837907
+domain: {t_min: 0.0, t_max: 1.0, x_min: -1.0, x_max: 1.0}
+model: {hidden_layers: 8, width: 20, input_order: tx}
+training:
+  n_ic: 34
+  n_bc_each: 33
+  n_f: 10000
+  adam_steps: 5000
+  adam_lr: 0.001
+  lbfgs_max_iter: 0
+  lbfgs_history_size: 50
+  log_every: 100
+  checkpoint_every: 500
+  lambda_ic: 1.0
+  lambda_bc: 1.0
+  lambda_f: 1.0
+evaluation_nx: 256
+evaluation_nt: 101

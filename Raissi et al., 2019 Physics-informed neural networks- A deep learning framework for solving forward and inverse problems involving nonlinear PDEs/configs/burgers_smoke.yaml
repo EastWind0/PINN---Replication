@@ -1,0 +1,22 @@
+name: burgers_smoke
+seed: 1234
+dtype: float64
+device: auto
+nu: 0.003183098861837907
+domain: {t_min: 0.0, t_max: 1.0, x_min: -1.0, x_max: 1.0}
+model: {hidden_layers: 2, width: 16, input_order: tx}
+training:
+  n_ic: 12
+  n_bc_each: 12
+  n_f: 64
+  adam_steps: 20
+  adam_lr: 0.001
+  lbfgs_max_iter: 5
+  lbfgs_history_size: 10
+  log_every: 5
+  checkpoint_every: 2
+  lambda_ic: 1.0
+  lambda_bc: 1.0
+  lambda_f: 1.0
+evaluation_nx: 64
+evaluation_nt: 31

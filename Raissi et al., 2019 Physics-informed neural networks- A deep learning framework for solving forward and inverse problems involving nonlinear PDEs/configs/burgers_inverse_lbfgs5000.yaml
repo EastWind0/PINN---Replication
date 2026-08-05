@@ -1,0 +1,29 @@
+name: burgers_inverse_lbfgs5000
+task: inverse
+seed: 1234
+dtype: float64
+device: cuda
+domain: {t_min: 0.0, t_max: 1.0, x_min: -1.0, x_max: 1.0}
+model: {hidden_layers: 8, width: 20, input_order: tx}
+physics:
+  inverse: true
+  lambda1: 1.0
+  lambda2_true: 0.003183098861837907
+  lambda2_init: 0.01
+  lambda2_trainable: true
+  parameterization: softplus
+  positivity_epsilon: 1.0e-8
+training:
+  n_u: 2000
+  n_f: 10000
+  noise_level: 0.0
+  weight_data: 1.0
+  weight_pde: 1.0
+  adam_steps: 10000
+  adam_lr: 0.001
+  lbfgs_max_iter: 5000
+  lbfgs_history_size: 50
+  log_every: 100
+  checkpoint_every: 500
+reference_nx: 256
+reference_nt: 101

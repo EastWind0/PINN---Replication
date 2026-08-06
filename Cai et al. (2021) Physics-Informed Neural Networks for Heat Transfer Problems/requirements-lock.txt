@@ -1,0 +1,8 @@
+# Proposed compatibility lock for the unmodified DeepStefan TensorFlow-1 code.
+# Upstream did not publish versions; verify on a clean Python 3.7 environment.
+tensorflow==1.15.5
+numpy==1.18.5
+scipy==1.4.1
+matplotlib==3.2.2
+seaborn==0.10.1
+pandas==1.0.5

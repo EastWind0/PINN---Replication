@@ -1,0 +1,5 @@
+exit_code=0
+elapsed_seconds=2404
+iterations=40000
+seed=1234
+runtime=WSL2 TensorFlow GPU

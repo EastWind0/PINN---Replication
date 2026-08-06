@@ -1,0 +1,5 @@
+exit_code=0
+elapsed_seconds=37.3836
+iterations=500
+device=GPU
+method=M2

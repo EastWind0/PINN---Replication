@@ -1,0 +1,3 @@
+minimum_recorded_dot=0.00025075991288758814
+nonpositive_recorded_dots=0
+recorded_dot_count=12000

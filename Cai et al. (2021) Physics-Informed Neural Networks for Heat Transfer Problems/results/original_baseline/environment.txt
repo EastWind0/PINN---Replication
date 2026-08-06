@@ -1,0 +1,128 @@
+captured_at=2026-08-06T18:27:51.6557291+08:00
+conda_prefix=D:\Anaconda\envs\Virtual_Metrology
+os=Microsoft Windows NT 10.0.26200.0
+gpu=NVIDIA GeForce RTX 3060 Laptop GPU, 566.07, 6144 MiB
+
+--- key runtime ---
+python=3.13.3 | packaged by Anaconda, Inc. | (main, Jun  4 2025, 14:18:28) [MSC v.1929 64 bit (AMD64)]
+tensorflow=2.21.0
+tensorflow_devices=['CPU']
+torch=2.13.0+cu126
+torch_cuda=12.6
+torch_cuda_available=True
+numpy=2.5.0
+
+--- conda list ---
+# packages in environment at D:\Anaconda\envs\Virtual_Metrology:
+#
+# Name                     Version          Build               Channel
+_python_abi3_support       1.0              hd8ed1ab_2          conda-forge
+absl-py                    2.5.0            pypi_0              pypi
+asttokens                  3.0.1            pyhd8ed1ab_0        conda-forge
+astunparse                 1.6.3            pypi_0              pypi
+bzip2                      1.0.8            h2bbff1b_6
+ca-certificates            2026.6.17        h4c7d964_0          conda-forge
+certifi                    2026.6.17        pypi_0              pypi
+charset-normalizer         3.4.7            pypi_0              pypi
+colorama                   0.4.6            pyhd8ed1ab_1        conda-forge
+comm                       0.2.3            pyhe01879c_0        conda-forge
+contourpy                  1.3.3            pypi_0              pypi
+cpython                    3.13.14          py313hd8ed1ab_100   conda-forge
+cycler                     0.12.1           pypi_0              pypi
+debugpy                    1.8.21           py313h927ade5_0     conda-forge
+decorator                  5.3.1            pyhd8ed1ab_0        conda-forge
+executing                  2.2.1            pyhd8ed1ab_0        conda-forge
+expat                      2.8.1            hd7fb8db_1
+filelock                   3.32.2           pypi_0              pypi
+flatbuffers                25.12.19         pypi_0              pypi
+fonttools                  4.63.0           pypi_0              pypi
+fsspec                     2026.7.0         pypi_0              pypi
+gast                       0.7.0            pypi_0              pypi
+google-pasta               0.2.0            pypi_0              pypi
+grpcio                     1.83.0           pypi_0              pypi
+h5py                       3.14.0           pypi_0              pypi
+idna                       3.18             pypi_0              pypi
+iniconfig                  2.3.0            pypi_0              pypi
+ipykernel                  7.3.0            pyh6dadd2b_0        conda-forge
+ipython                    9.15.0           pyhe2676ad_0        conda-forge
+ipython_pygments_lexers    1.1.1            pyhd8ed1ab_0        conda-forge
+jedi                       0.20.0           pyhcf101f3_0        conda-forge
+jinja2                     3.1.6            pypi_0              pypi
+jupyter_client             8.9.1            pyhcf101f3_0        conda-forge
+jupyter_core               5.9.1            pyh6dadd2b_0        conda-forge
+kagglehub                  1.0.2            pypi_0              pypi
+kagglesdk                  0.1.30           pypi_0              pypi
+keras                      3.15.1           pypi_0              pypi
+kiwisolver                 1.5.0            pypi_0              pypi
+krb5                       1.22.2           h719d79b_1          conda-forge
+libclang                   18.1.1           pypi_0              pypi
+libexpat                   2.8.1            hd7fb8db_1
+libffi                     3.4.8            h42d73b9_3
+libmpdec                   4.0.1            h1c6eee0_0
+libsodium                  1.0.22           h6a83c73_1          conda-forge
+libzlib                    1.3.2            h1c6eee0_0
+lxml                       6.1.1            pypi_0              pypi
+markdown-it-py             4.2.0            pypi_0              pypi
+markupsafe                 3.0.3            pypi_0              pypi
+matplotlib                 3.11.1           pypi_0              pypi
+matplotlib-inline          0.2.2            pyhd8ed1ab_0        conda-forge
+mdurl                      0.1.2            pypi_0              pypi
+ml-dtypes                  0.5.4            pypi_0              pypi
+mpmath                     1.3.0            pypi_0              pypi
+namex                      0.1.0            pypi_0              pypi
+nest-asyncio2              1.7.2            pyhcf101f3_0        conda-forge
+networkx                   3.6.1            pypi_0              pypi
+numpy                      2.5.0            pypi_0              pypi
+openssl                    3.6.3            hf411b9b_0          conda-forge
+opt-einsum                 3.4.0            pypi_0              pypi
+optree                     0.19.1           pypi_0              pypi
+packaging                  26.0             py313haa95532_0
+pandas                     3.0.3            pypi_0              pypi
+parso                      0.8.7            pyhcf101f3_0        conda-forge
+pikepdf                    10.11.0          pypi_0              pypi
+pillow                     12.3.0           pypi_0              pypi
+pip                        26.1.2           pyhc872135_0
+platformdirs               4.10.0           pyhcf101f3_0        conda-forge
+pluggy                     1.6.0            pypi_0              pypi
+prompt-toolkit             3.0.52           pyha770c72_0        conda-forge
+protobuf                   7.35.1           pypi_0              pypi
+psutil                     7.2.2            py313h5fd188c_0     conda-forge
+pure_eval                  0.2.3            pyhd8ed1ab_1        conda-forge
+pygments                   2.20.0           pyhd8ed1ab_0        conda-forge
+pyparsing                  3.3.2            pypi_0              pypi
+pytest                     9.1.1            pypi_0              pypi
+python                     3.13.3           h286a616_100_cp313
+python-dateutil            2.9.0.post0      pyhe01879c_2        conda-forge
+python-gil                 3.13.14          h4df99d1_100        conda-forge
+python_abi                 3.13             3_cp313
+pywin32                    312              py313h40c08fc_0     conda-forge
+pyyaml                     6.0.3            pypi_0              pypi
+pyzmq                      27.1.0           py312h343a6d4_3     conda-forge
+requests                   2.34.2           pypi_0              pypi
+rich                       15.0.0           pypi_0              pypi
+scipy                      1.18.0           pypi_0              pypi
+setuptools                 82.0.1           py313haa95532_0
+six                        1.17.0           pyhe01879c_1        conda-forge
+sqlite                     3.53.2           hee5a0db_0
+stack_data                 0.6.3            pyhd8ed1ab_1        conda-forge
+sympy                      1.14.0           pypi_0              pypi
+tensorflow                 2.21.0           pypi_0              pypi
+termcolor                  3.3.0            pypi_0              pypi
+tk                         8.6.15           hf199647_0
+torch                      2.13.0+cu126     pypi_0              pypi
+tornado                    6.5.7            py313h5ea7bf4_0     conda-forge
+tqdm                       4.68.3           pypi_0              pypi
+traitlets                  5.15.1           pyhcf101f3_0        conda-forge
+typing_extensions          4.15.0           pyhcf101f3_0        conda-forge
+tzdata                     2026.2           pypi_0              pypi
+ucrt                       10.0.22621.0     haa95532_0
+urllib3                    2.7.0            pypi_0              pypi
+vc                         14.3             h2df5915_12
+vc14_runtime               14.44.35208      h4927774_12
+vs2015_runtime             14.44.35208      ha6b5a95_12
+wcwidth                    0.8.1            pyhd8ed1ab_0        conda-forge
+wheel                      0.47.0           py313haa95532_0
+wrapt                      2.3.0            pypi_0              pypi
+xz                         5.8.2            h53af0af_0
+zeromq                     4.3.5            h3a581c9_11         conda-forge
+zlib                       1.3.2            h1c6eee0_0

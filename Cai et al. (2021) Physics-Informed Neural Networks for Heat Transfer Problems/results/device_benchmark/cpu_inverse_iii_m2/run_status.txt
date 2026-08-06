@@ -1,0 +1,5 @@
+exit_code=0
+elapsed_seconds=32.365
+iterations=500
+device=CPU
+method=M2

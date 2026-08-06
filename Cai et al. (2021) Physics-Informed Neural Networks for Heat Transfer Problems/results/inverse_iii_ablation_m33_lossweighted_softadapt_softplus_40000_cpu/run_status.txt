@@ -1,0 +1,9 @@
+﻿exit_code=0
+elapsed_seconds=367.631
+iterations=40000
+seed=1234
+device=CPU
+method=M3.3
+alpha_constraint=softplus
+optimizer=Adam
+learning_rate=1e-3 * 0.9^(global_step/1000)

@@ -1,0 +1,35 @@
+experiment: inverse_two_phase_stefan_type_iii
+source_commit: ddf7499c570d83c25a76eb20fce2b238840f4b6c
+entrypoint: src/deepstefan_tf2_compat/Stefan1D_2P_inverse_III.py
+seed: 1234
+dtype: float32
+device: CPU
+domain:
+  x: [0.0, 2.0]
+  t: [0.0, 1.0]
+observations: 200
+temperature_network: [2, 100, 100, 100, 2]
+interface_network: [1, 100, 100, 100, 1]
+activation: tanh
+method: M1
+optimizer:
+  name: Adam
+  iterations: 40000
+  batch_size: 128
+  initial_learning_rate: 0.001
+  decay_steps: 1000
+  decay_rate: 0.9
+  staircase: false
+diffusivity_initialization:
+  alpha_1: 0.1
+  alpha_2: 0.1
+diffusivity_exact:
+  alpha_1: 2.0
+  alpha_2: 1.0
+runtime:
+  conda_environment: Virtual_Metrology
+  conda_prefix: D:/Anaconda/envs/Virtual_Metrology
+  tensorflow: 2.21.0
+  api_mode: tensorflow.compat.v1
+  mplbackend: Agg
+  oneDNN: false

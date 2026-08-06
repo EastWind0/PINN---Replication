@@ -1,0 +1,6 @@
+﻿exit_code=0
+elapsed_seconds=181.35
+iterations=40000
+seed=1234
+device=CPU
+optimizer=Adam

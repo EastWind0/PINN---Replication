@@ -1,0 +1,4 @@
+﻿exit_code=0
+elapsed_seconds=74.965
+iterations=4000
+seed=1234

@@ -1,0 +1,4 @@
+exit_code=0
+elapsed_seconds=22.888
+iterations=200
+device=GPU

@@ -1,0 +1,34 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1786035183.336270     652 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:From /home/eric_eastwind0/venvs/deepstefan/lib/python3.13/site-packages/tensorflow/python/compat/v2_compat.py:98: disable_resource_variables (from tensorflow.python.ops.resource_variables_toggle) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+I0000 00:00:1786035188.141933     652 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 3586 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 3060 Laptop GPU, pci bus id: 0000:01:00.0, compute capability: 8.6
+I0000 00:00:1786035189.689922     652 mlir_graph_optimization_pass.cc:437] MLIR V1 optimization pass is not enabled
+It: 0, Loss: 4.673e+00, Loss_u: 3.292e+00, Loss_Scs: 4.033e-01, Loss_res: 9.775e-01, Time: 1.85
+It: 10, Loss: 2.886e+00, Loss_u: 1.717e+00, Loss_Scs: 7.296e-01, Loss_res: 4.402e-01, Time: 0.51
+It: 20, Loss: 2.340e+00, Loss_u: 1.777e+00, Loss_Scs: 2.397e-01, Loss_res: 3.235e-01, Time: 0.50
+It: 30, Loss: 2.033e+00, Loss_u: 1.413e+00, Loss_Scs: 1.590e-01, Loss_res: 4.610e-01, Time: 0.52
+It: 40, Loss: 1.663e+00, Loss_u: 1.030e+00, Loss_Scs: 9.000e-02, Loss_res: 5.425e-01, Time: 0.52
+It: 50, Loss: 1.584e+00, Loss_u: 9.329e-01, Loss_Scs: 9.830e-02, Loss_res: 5.533e-01, Time: 0.50
+It: 60, Loss: 1.407e+00, Loss_u: 8.958e-01, Loss_Scs: 9.322e-02, Loss_res: 4.183e-01, Time: 0.51
+It: 70, Loss: 1.313e+00, Loss_u: 7.814e-01, Loss_Scs: 7.458e-02, Loss_res: 4.567e-01, Time: 0.53
+It: 80, Loss: 1.275e+00, Loss_u: 8.427e-01, Loss_Scs: 6.410e-02, Loss_res: 3.679e-01, Time: 0.54
+It: 90, Loss: 1.229e+00, Loss_u: 8.645e-01, Loss_Scs: 6.556e-02, Loss_res: 2.988e-01, Time: 0.54
+It: 100, Loss: 1.181e+00, Loss_u: 8.096e-01, Loss_Scs: 6.256e-02, Loss_res: 3.085e-01, Time: 0.53
+It: 110, Loss: 1.052e+00, Loss_u: 7.206e-01, Loss_Scs: 5.482e-02, Loss_res: 2.765e-01, Time: 0.54
+It: 120, Loss: 1.167e+00, Loss_u: 8.990e-01, Loss_Scs: 5.444e-02, Loss_res: 2.138e-01, Time: 0.50
+It: 130, Loss: 1.019e+00, Loss_u: 7.155e-01, Loss_Scs: 5.080e-02, Loss_res: 2.528e-01, Time: 0.53
+It: 140, Loss: 9.069e-01, Loss_u: 5.822e-01, Loss_Scs: 4.062e-02, Loss_res: 2.841e-01, Time: 0.54
+It: 150, Loss: 9.896e-01, Loss_u: 6.382e-01, Loss_Scs: 3.793e-02, Loss_res: 3.134e-01, Time: 0.51
+It: 160, Loss: 7.016e-01, Loss_u: 4.341e-01, Loss_Scs: 3.026e-02, Loss_res: 2.372e-01, Time: 0.51
+It: 170, Loss: 7.914e-01, Loss_u: 5.173e-01, Loss_Scs: 3.103e-02, Loss_res: 2.430e-01, Time: 0.50
+It: 180, Loss: 6.387e-01, Loss_u: 3.620e-01, Loss_Scs: 2.707e-02, Loss_res: 2.496e-01, Time: 0.55
+It: 190, Loss: 5.258e-01, Loss_u: 2.860e-01, Loss_Scs: 2.847e-02, Loss_res: 2.113e-01, Time: 0.53
+Relative L2 error_u: 2.02e-01
+Relative L2 error_s: 6.93e-02
+/tmp/deepstefan_gpu_bench_inverse_i/src/Stefan1D_2P_inverse_I.py:171: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+/tmp/deepstefan_gpu_bench_inverse_i/src/Stefan1D_2P_inverse_I.py:190: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
